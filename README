@@ -1,0 +1,73 @@
+HYDROVERSE 3D
+
+Media Pembelajaran Interaktif Siklus Hidrologi Berbasis AR, VR, dan Generative AI
+
+Deskripsi Proyek
+
+HYDROVERSE 3D merupakan media pembelajaran interaktif yang dirancang untuk membantu mahasiswa memahami proses siklus hidrologi, mulai dari penguapan (evaporasi), kondensasi, presipitasi (hujan), infiltrasi, hingga limpasan permukaan yang masuk ke saluran drainase.
+
+Aplikasi ini menggabungkan konsep Augmented Reality (AR), Virtual Reality (VR), dan Generative AI untuk menciptakan pengalaman belajar yang lebih visual, interaktif, dan mandiri.
+
+Tujuan
+
+Memvisualisasikan proses siklus hidrologi.
+
+Memahami hubungan intensitas hujan dengan infiltrasi dan limpasan.
+
+Membandingkan kemampuan infiltrasi berbagai jenis tanah.
+
+Menganalisis potensi limpasan menuju saluran drainase.
+
+Mendukung pembelajaran mandiri menggunakan AI Tutor.
+
+Fitur Aplikasi
+
+Visualisasi tahapan siklus hidrologi.
+
+Simulasi intensitas hujan ringan hingga sangat lebat.
+
+Pengaturan jenis tanah (pasir, lempung berpasir, dan liat).
+
+Pengaturan tingkat kejenuhan tanah.
+
+Perhitungan infiltrasi dan limpasan permukaan.
+
+AI Tutor untuk membantu interpretasi hasil simulasi.
+
+Konsep pengembangan AR dan VR.
+
+Teknologi
+
+HTML5
+
+CSS3
+
+JavaScript
+
+Konsep Three.js dan WebXR untuk pengembangan 3D, AR, dan VR.
+
+Generative AI melalui integrasi LLM API pada tahap pengembangan lanjutan.
+
+Cara Menjalankan
+
+Unduh atau clone repository ini.
+
+Buka file index.html menggunakan browser.
+
+Atur intensitas hujan, jenis tanah, dan kejenuhan tanah.
+
+Amati hasil infiltrasi dan limpasan.
+
+Gunakan fitur AI Tutor untuk melihat interpretasi hasil simulasi.
+
+Catatan Pengembangan
+
+Versi prototipe saat ini menyediakan simulasi hidrologi interaktif berbasis HTML, CSS, dan JavaScript. Fitur AR, VR, dan integrasi Generative AI eksternal masih merupakan rencana pengembangan lanjutan.
+
+Manfaat Pembelajaran
+
+Media ini diharapkan membantu mahasiswa memahami fenomena hidrologi secara kontekstual, terutama hubungan antara curah hujan, karakteristik tanah, infiltrasi, limpasan permukaan, dan sistem drainase.
+
+Pengembang
+
+Proyek media pembelajaran ini dikembangkan untuk memenuhi tugas pengembangan media pembelajaran interaktif berbasis teknologi AR/VR dan Generative AI.
